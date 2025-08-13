@@ -1,0 +1,494 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - HealthCare Medical Center</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="nav-brand">
+                <i class="fas fa-heartbeat"></i>
+                <span>HealthCare Medical Center</span>
+            </div>
+            <nav class="nav-menu" id="navMenu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="services.html" class="nav-link">Services</a>
+                <a href="doctors.html" class="nav-link">Doctors</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="contact.html" class="nav-link active">Contact</a>
+                <a href="appointment.html" class="nav-link appointment-btn">Book Appointment</a>
+            </nav>
+            <div class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Contact Us</h1>
+                <p>We're here to help. Reach out to us for appointments, questions, or emergency care.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick Contact -->
+    <section class="quick-contact">
+        <div class="container">
+            <div class="quick-contact-grid">
+                <div class="contact-card emergency">
+                    <i class="fas fa-ambulance"></i>
+                    <h3>Emergency</h3>
+                    <p>24/7 Emergency Services</p>
+                    <a href="tel:555-123-4567" class="btn btn-emergency">Call (555) 123-4567</a>
+                </div>
+                <div class="contact-card appointment">
+                    <i class="fas fa-phone"></i>
+                    <h3>Appointments</h3>
+                    <p>Schedule your visit</p>
+                    <a href="tel:555-123-4568" class="btn btn-primary">Call (555) 123-4568</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Contact Section -->
+    <section class="contact-main">
+        <div class="container">
+            <div class="contact-grid">
+                <!-- Contact Information -->
+                <div class="contact-info">
+                    <h2>Get in Touch</h2>
+                    
+                    <div class="info-cards">
+                        <div class="info-card">
+                            <div class="info-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="info-content">
+                                <h3>Address</h3>
+                                <p>123 Healthcare Avenue<br>
+                                Medical District<br>
+                                Healthcare City, MC 12345</p>
+                            </div>
+                        </div>
+
+                        <div class="info-card">
+                            <div class="info-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div class="info-content">
+                                <h3>Phone Numbers</h3>
+                                <p><strong>Emergency:</strong> (555) 123-4567<br>
+                                <strong>Appointments:</strong> (555) 123-4568<br>
+                                <strong>General Info:</strong> (555) 123-4569<br>
+                                <strong>Billing:</strong> (555) 123-4570</p>
+                            </div>
+                        </div>
+
+                        <div class="info-card">
+                            <div class="info-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="info-content">
+                                <h3>Email</h3>
+                                <p><strong>General:</strong> info@healthcare.com<br>
+                                <strong>Appointments:</strong> appointments@healthcare.com<br>
+                                <strong>Billing:</strong> billing@healthcare.com</p>
+                            </div>
+                        </div>
+
+                        <div class="info-card">
+                            <div class="info-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div class="info-content">
+                                <h3>Hours</h3>
+                                <p><strong>Emergency:</strong> 24/7<br>
+                                <strong>Main Hospital:</strong> 24/7<br>
+                                <strong>Outpatient:</strong> Mon-Fri 8AM-6PM<br>
+                                <strong>Pharmacy:</strong> Mon-Fri 7AM-9PM, Weekends 9AM-5PM</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="contact-form">
+                    <div class="form-card">
+                        <div class="form-header">
+                            <i class="fas fa-comments"></i>
+                            <h3>Send us a Message</h3>
+                            <p>Have a question or need assistance? We'll get back to you within 24 hours.</p>
+                        </div>
+                        <form id="contactForm">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="firstName" class="form-label">First Name</label>
+                                    <input type="text" id="firstName" class="form-input" placeholder="John" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="lastName" class="form-label">Last Name</label>
+                                    <input type="text" id="lastName" class="form-input" placeholder="Doe" required>
+                                </div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="email" class="form-label">Email</label>
+                                <input type="email" id="email" class="form-input" placeholder="john.doe@example.com" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="phone" class="form-label">Phone Number</label>
+                                <input type="tel" id="phone" class="form-input" placeholder="(555) 123-4567">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="subject" class="form-label">Subject</label>
+                                <input type="text" id="subject" class="form-input" placeholder="How can we help you?" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="message" class="form-label">Message</label>
+                                <textarea id="message" class="form-textarea" placeholder="Please describe your question or concern..." rows="5" required></textarea>
+                            </div>
+                            
+                            <button type="submit" class="btn btn-primary" style="width: 100%;">
+                                <i class="fas fa-paper-plane"></i> Send Message
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Directions -->
+    <section class="directions">
+        <div class="container">
+            <div class="section-header">
+                <h2>Getting Here</h2>
+                <p>Multiple transportation options to reach our facility</p>
+            </div>
+            <div class="directions-grid">
+                <div class="direction-card">
+                    <i class="fas fa-car"></i>
+                    <h3>By Car</h3>
+                    <ul>
+                        <li>Free parking available</li>
+                        <li>Valet service Mon-Fri</li>
+                        <li>Easy highway access</li>
+                    </ul>
+                </div>
+                <div class="direction-card">
+                    <i class="fas fa-bus"></i>
+                    <h3>Public Transit</h3>
+                    <ul>
+                        <li>Bus routes 15, 22, 45</li>
+                        <li>Metro station nearby</li>
+                        <li>Wheelchair accessible</li>
+                    </ul>
+                </div>
+                <div class="direction-card">
+                    <i class="fas fa-route"></i>
+                    <h3>Navigation</h3>
+                    <ul>
+                        <li>GPS coordinates available</li>
+                        <li>Clear signage from highways</li>
+                        <li>Multiple entrances</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section -->
+    <section class="map-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Location</h2>
+            </div>
+            <div class="map-placeholder">
+                <i class="fas fa-map-marker-alt"></i>
+                <p>Interactive map would be integrated here</p>
+                <p>123 Healthcare Avenue, Medical City, MC 12345</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-brand">
+                        <i class="fas fa-heartbeat"></i>
+                        <span>HealthCare Medical Center</span>
+                    </div>
+                    <p>Providing exceptional healthcare services with compassion and expertise since 1998.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="doctors.html">Doctors</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Services</h3>
+                    <ul>
+                        <li><a href="services.html">Cardiology</a></li>
+                        <li><a href="services.html">Neurology</a></li>
+                        <li><a href="services.html">Orthopedics</a></li>
+                        <li><a href="services.html">Emergency Care</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <div class="contact-info">
+                        <p><i class="fas fa-map-marker-alt"></i> 123 Healthcare Avenue, Medical City, MC 12345</p>
+                        <p><i class="fas fa-phone"></i> (555) 123-4567</p>
+                        <p><i class="fas fa-envelope"></i> info@healthcare.com</p>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 HealthCare Medical Center. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <script>
+        // Contact form handling
+        document.getElementById('contactForm').addEventListener('submit', async function(e) {
+            e.preventDefault();
+            
+            const form = e.target;
+            const formData = new FormData(form);
+            
+            setFormLoading(form, true);
+            
+            // Simulate form submission
+            try {
+                await simulateFormSubmission(formData);
+                showNotification('Message sent successfully! We\'ll get back to you within 24 hours.', 'success');
+                form.reset();
+            } catch (error) {
+                showNotification('Failed to send message. Please try again.', 'error');
+            } finally {
+                setFormLoading(form, false);
+            }
+        });
+    </script>
+    <style>
+        .quick-contact {
+            padding: 40px 0;
+            background: #f8fafc;
+        }
+
+        .quick-contact-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .contact-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 12px;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+        }
+
+        .contact-card.emergency {
+            border: 2px solid #dc2626;
+        }
+
+        .contact-card.appointment {
+            border: 2px solid #2563eb;
+        }
+
+        .contact-card i {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        .contact-card.emergency i {
+            color: #dc2626;
+        }
+
+        .contact-card.appointment i {
+            color: #2563eb;
+        }
+
+        .contact-main {
+            padding: 80px 0;
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+        }
+
+        .info-cards {
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+        }
+
+        .info-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            display: flex;
+            gap: 1rem;
+            border: 1px solid #e5e7eb;
+        }
+
+        .info-icon {
+            width: 60px;
+            height: 60px;
+            background: rgba(37, 99, 235, 0.1);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+
+        .info-icon i {
+            color: #2563eb;
+            font-size: 1.5rem;
+        }
+
+        .info-content h3 {
+            margin-bottom: 0.5rem;
+            color: #1f2937;
+        }
+
+        .info-content p {
+            color: #6b7280;
+            line-height: 1.6;
+        }
+
+        .form-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            border: 1px solid #e5e7eb;
+        }
+
+        .form-header {
+            margin-bottom: 2rem;
+        }
+
+        .form-header i {
+            color: #2563eb;
+            font-size: 2rem;
+            margin-bottom: 1rem;
+        }
+
+        .form-header h3 {
+            margin-bottom: 0.5rem;
+        }
+
+        .directions {
+            padding: 80px 0;
+            background: #f8fafc;
+        }
+
+        .directions-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .direction-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 12px;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            border: 1px solid #e5e7eb;
+        }
+
+        .direction-card i {
+            font-size: 3rem;
+            color: #2563eb;
+            margin-bottom: 1rem;
+        }
+
+        .direction-card ul {
+            list-style: none;
+            padding: 0;
+            margin-top: 1rem;
+        }
+
+        .direction-card ul li {
+            padding: 0.25rem 0;
+            color: #6b7280;
+        }
+
+        .map-section {
+            padding: 80px 0;
+        }
+
+        .map-placeholder {
+            background: #e5e7eb;
+            border-radius: 12px;
+            height: 400px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            color: #6b7280;
+        }
+
+        .map-placeholder i {
+            font-size: 4rem;
+            margin-bottom: 1rem;
+        }
+
+        @media (max-width: 768px) {
+            .contact-grid {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+
+            .quick-contact-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .directions-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</body>
+</html>

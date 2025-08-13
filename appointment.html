@@ -1,0 +1,716 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Appointment - HealthCare Medical Center</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="nav-brand">
+                <i class="fas fa-heartbeat"></i>
+                <span>HealthCare Medical Center</span>
+            </div>
+            <nav class="nav-menu" id="navMenu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="services.html" class="nav-link">Services</a>
+                <a href="doctors.html" class="nav-link">Doctors</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+                <a href="appointment.html" class="nav-link appointment-btn active">Book Appointment</a>
+            </nav>
+            <div class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Book an Appointment</h1>
+                <p>Schedule your visit with our expert medical professionals. We're here to provide you with exceptional healthcare.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Progress Indicator -->
+    <section class="progress-section">
+        <div class="container">
+            <div class="progress-indicator">
+                <div class="progress-step active" data-step="1">
+                    <div class="step-number">1</div>
+                    <span>Select Service</span>
+                </div>
+                <div class="progress-line"></div>
+                <div class="progress-step" data-step="2">
+                    <div class="step-number">2</div>
+                    <span>Book Appointment</span>
+                </div>
+                <div class="progress-line"></div>
+                <div class="progress-step" data-step="3">
+                    <div class="step-number">3</div>
+                    <span>Confirmation</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Appointment Form -->
+    <section class="appointment-form">
+        <div class="container">
+            <!-- Step 1: Select Service -->
+            <div class="form-step active" id="step1">
+                <div class="form-card">
+                    <div class="form-header">
+                        <h2>Select Department & Doctor</h2>
+                        <p>Choose the medical department and preferred doctor for your appointment.</p>
+                    </div>
+                    <form id="serviceForm">
+                        <div class="form-group">
+                            <label for="department" class="form-label">Department</label>
+                            <select id="department" class="form-select" required>
+                                <option value="">Select a department</option>
+                                <option value="cardiology">Cardiology</option>
+                                <option value="neurology">Neurology</option>
+                                <option value="orthopedics">Orthopedics</option>
+                                <option value="ophthalmology">Ophthalmology</option>
+                                <option value="pediatrics">Pediatrics</option>
+                                <option value="internal-medicine">Internal Medicine</option>
+                                <option value="emergency">Emergency Medicine</option>
+                                <option value="surgery">General Surgery</option>
+                                <option value="oncology">Oncology</option>
+                                <option value="radiology">Radiology</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="doctor" class="form-label">Preferred Doctor (Optional)</label>
+                            <select id="doctor" class="form-select">
+                                <option value="">Select a doctor</option>
+                                <option value="dr-sarah-johnson">Dr. Sarah Johnson - Cardiology</option>
+                                <option value="dr-michael-chen">Dr. Michael Chen - Neurology</option>
+                                <option value="dr-emily-rodriguez">Dr. Emily Rodriguez - Orthopedics</option>
+                                <option value="dr-david-kim">Dr. David Kim - Ophthalmology</option>
+                                <option value="dr-lisa-thompson">Dr. Lisa Thompson - Pediatrics</option>
+                                <option value="dr-robert-martinez">Dr. Robert Martinez - Internal Medicine</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="visitType" class="form-label">Type of Visit</label>
+                            <select id="visitType" class="form-select" required>
+                                <option value="">Select visit type</option>
+                                <option value="new-patient">New Patient Consultation</option>
+                                <option value="follow-up">Follow-up Visit</option>
+                                <option value="routine">Routine Checkup</option>
+                                <option value="urgent">Urgent Care</option>
+                            </select>
+                        </div>
+
+                        <button type="button" class="btn btn-primary" onclick="nextStep(2)">Continue to Appointment Details</button>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Step 2: Appointment Details -->
+            <div class="form-step" id="step2">
+                <div class="form-cards-grid">
+                    <!-- Date & Time Selection -->
+                    <div class="form-card">
+                        <div class="form-header">
+                            <h3>Select Date & Time</h3>
+                            <p>Choose your preferred appointment date and time.</p>
+                        </div>
+                        
+                        <div class="datetime-selection">
+                            <div class="date-section">
+                                <label class="form-label">Select Date</label>
+                                <div class="calendar-grid">
+                                    <div class="calendar-day" data-date="2024-01-15">15</div>
+                                    <div class="calendar-day" data-date="2024-01-16">16</div>
+                                    <div class="calendar-day" data-date="2024-01-17">17</div>
+                                    <div class="calendar-day" data-date="2024-01-18">18</div>
+                                    <div class="calendar-day" data-date="2024-01-19">19</div>
+                                    <div class="calendar-day" data-date="2024-01-22">22</div>
+                                    <div class="calendar-day" data-date="2024-01-23">23</div>
+                                    <div class="calendar-day" data-date="2024-01-24">24</div>
+                                </div>
+                            </div>
+
+                            <div class="time-section">
+                                <label class="form-label">Available Times</label>
+                                <div class="time-slots">
+                                    <div class="time-slot" data-time="08:00">8:00 AM</div>
+                                    <div class="time-slot" data-time="08:30">8:30 AM</div>
+                                    <div class="time-slot" data-time="09:00">9:00 AM</div>
+                                    <div class="time-slot" data-time="09:30">9:30 AM</div>
+                                    <div class="time-slot" data-time="10:00">10:00 AM</div>
+                                    <div class="time-slot" data-time="10:30">10:30 AM</div>
+                                    <div class="time-slot" data-time="11:00">11:00 AM</div>
+                                    <div class="time-slot" data-time="11:30">11:30 AM</div>
+                                    <div class="time-slot" data-time="13:00">1:00 PM</div>
+                                    <div class="time-slot" data-time="13:30">1:30 PM</div>
+                                    <div class="time-slot" data-time="14:00">2:00 PM</div>
+                                    <div class="time-slot" data-time="14:30">2:30 PM</div>
+                                    <div class="time-slot" data-time="15:00">3:00 PM</div>
+                                    <div class="time-slot" data-time="15:30">3:30 PM</div>
+                                    <div class="time-slot" data-time="16:00">4:00 PM</div>
+                                    <div class="time-slot" data-time="16:30">4:30 PM</div>
+                                    <div class="time-slot" data-time="17:00">5:00 PM</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Patient Information -->
+                    <div class="form-card">
+                        <div class="form-header">
+                            <h3>Patient Information</h3>
+                            <p>Please provide your contact and health information.</p>
+                        </div>
+                        
+                        <form id="patientForm">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="firstName" class="form-label">First Name *</label>
+                                    <input type="text" id="firstName" class="form-input" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="lastName" class="form-label">Last Name *</label>
+                                    <input type="text" id="lastName" class="form-input" required>
+                                </div>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="email" class="form-label">Email *</label>
+                                    <input type="email" id="email" class="form-input" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="phone" class="form-label">Phone Number *</label>
+                                    <input type="tel" id="phone" class="form-input" required>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="dateOfBirth" class="form-label">Date of Birth *</label>
+                                <input type="date" id="dateOfBirth" class="form-input" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="insurance" class="form-label">Insurance Provider</label>
+                                <select id="insurance" class="form-select">
+                                    <option value="">Select insurance provider</option>
+                                    <option value="aetna">Aetna</option>
+                                    <option value="bluecross">Blue Cross Blue Shield</option>
+                                    <option value="cigna">Cigna</option>
+                                    <option value="united">United Healthcare</option>
+                                    <option value="medicare">Medicare</option>
+                                    <option value="medicaid">Medicaid</option>
+                                    <option value="self-pay">Self Pay</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="reason" class="form-label">Reason for Visit</label>
+                                <textarea id="reason" class="form-textarea" placeholder="Please describe the reason for your visit..." rows="3"></textarea>
+                            </div>
+
+                            <div class="form-actions">
+                                <button type="button" class="btn btn-outline" onclick="prevStep(1)">Back</button>
+                                <button type="button" class="btn btn-primary" onclick="submitAppointment()">Book Appointment</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Step 3: Confirmation -->
+            <div class="form-step" id="step3">
+                <div class="form-card confirmation-card">
+                    <div class="confirmation-icon">
+                        <i class="fas fa-check-circle"></i>
+                    </div>
+                    <h2>Appointment Confirmed!</h2>
+                    <p>Your appointment has been successfully scheduled. We've sent a confirmation email with all the details.</p>
+                    
+                    <div class="appointment-summary">
+                        <h3>Appointment Details</h3>
+                        <div class="summary-item">
+                            <i class="fas fa-calendar-alt"></i>
+                            <span>Date & Time: <strong id="confirmDate">January 15, 2024 at 10:00 AM</strong></span>
+                        </div>
+                        <div class="summary-item">
+                            <i class="fas fa-user-md"></i>
+                            <span>Doctor: <strong id="confirmDoctor">Dr. Sarah Johnson</strong></span>
+                        </div>
+                        <div class="summary-item">
+                            <i class="fas fa-hospital"></i>
+                            <span>Department: <strong id="confirmDepartment">Cardiology</strong></span>
+                        </div>
+                        <div class="summary-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Location: <strong>Building A, Floor 3</strong></span>
+                        </div>
+                    </div>
+
+                    <div class="next-steps">
+                        <h3>What's Next?</h3>
+                        <ul>
+                            <li>Please arrive 15 minutes early for check-in</li>
+                            <li>Bring a valid ID and insurance card</li>
+                            <li>Complete any required forms online before your visit</li>
+                            <li>If you need to reschedule, call us at (555) 123-4568</li>
+                        </ul>
+                    </div>
+
+                    <div class="confirmation-actions">
+                        <a href="index.html" class="btn btn-primary">Return to Home</a>
+                        <button class="btn btn-outline" onclick="window.print()">Print Confirmation</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-brand">
+                        <i class="fas fa-heartbeat"></i>
+                        <span>HealthCare Medical Center</span>
+                    </div>
+                    <p>Providing exceptional healthcare services with compassion and expertise since 1998.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="doctors.html">Doctors</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Services</h3>
+                    <ul>
+                        <li><a href="services.html">Cardiology</a></li>
+                        <li><a href="services.html">Neurology</a></li>
+                        <li><a href="services.html">Orthopedics</a></li>
+                        <li><a href="services.html">Emergency Care</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <div class="contact-info">
+                        <p><i class="fas fa-map-marker-alt"></i> 123 Healthcare Avenue, Medical City, MC 12345</p>
+                        <p><i class="fas fa-phone"></i> (555) 123-4567</p>
+                        <p><i class="fas fa-envelope"></i> info@healthcare.com</p>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 HealthCare Medical Center. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <script>
+        let currentStep = 1;
+        let selectedDate = '';
+        let selectedTime = '';
+
+        function nextStep(step) {
+            if (validateCurrentStep()) {
+                document.querySelector('.form-step.active').classList.remove('active');
+                document.getElementById(`step${step}`).classList.add('active');
+                
+                document.querySelector('.progress-step.active').classList.remove('active');
+                document.querySelector(`[data-step="${step}"]`).classList.add('active');
+                
+                currentStep = step;
+            }
+        }
+
+        function prevStep(step) {
+            document.querySelector('.form-step.active').classList.remove('active');
+            document.getElementById(`step${step}`).classList.add('active');
+            
+            document.querySelector('.progress-step.active').classList.remove('active');
+            document.querySelector(`[data-step="${step}"]`).classList.add('active');
+            
+            currentStep = step;
+        }
+
+        function validateCurrentStep() {
+            if (currentStep === 1) {
+                const department = document.getElementById('department').value;
+                const visitType = document.getElementById('visitType').value;
+                
+                if (!department || !visitType) {
+                    alert('Please fill in all required fields.');
+                    return false;
+                }
+            }
+            return true;
+        }
+
+        async function submitAppointment() {
+            const requiredFields = document.querySelectorAll('#patientForm [required]');
+            let isValid = true;
+
+            requiredFields.forEach(field => {
+                if (!field.value.trim()) {
+                    isValid = false;
+                    field.style.borderColor = '#dc2626';
+                }
+            });
+
+            if (!selectedDate || !selectedTime) {
+                alert('Please select both date and time for your appointment.');
+                return;
+            }
+
+            if (!isValid) {
+                alert('Please fill in all required fields.');
+                return;
+            }
+
+            // Show loading
+            const submitBtn = event.target;
+            const originalText = submitBtn.textContent;
+            submitBtn.textContent = 'Booking...';
+            submitBtn.disabled = true;
+
+            // Simulate API call
+            await new Promise(resolve => setTimeout(resolve, 2000));
+
+            // Update confirmation details
+            updateConfirmationDetails();
+
+            // Go to confirmation step
+            nextStep(3);
+
+            // Reset button
+            submitBtn.textContent = originalText;
+            submitBtn.disabled = false;
+
+            showNotification('Appointment booked successfully!', 'success');
+        }
+
+        function updateConfirmationDetails() {
+            const department = document.getElementById('department').options[document.getElementById('department').selectedIndex].text;
+            const doctor = document.getElementById('doctor').options[document.getElementById('doctor').selectedIndex].text || 'To be assigned';
+            
+            document.getElementById('confirmDate').textContent = `${selectedDate} at ${selectedTime}`;
+            document.getElementById('confirmDoctor').textContent = doctor;
+            document.getElementById('confirmDepartment').textContent = department;
+        }
+
+        // Calendar and time slot selection
+        document.addEventListener('DOMContentLoaded', function() {
+            // Calendar day selection
+            document.querySelectorAll('.calendar-day').forEach(day => {
+                day.addEventListener('click', function() {
+                    document.querySelectorAll('.calendar-day').forEach(d => d.classList.remove('selected'));
+                    this.classList.add('selected');
+                    selectedDate = this.dataset.date;
+                });
+            });
+
+            // Time slot selection
+            document.querySelectorAll('.time-slot').forEach(slot => {
+                slot.addEventListener('click', function() {
+                    document.querySelectorAll('.time-slot').forEach(s => s.classList.remove('selected'));
+                    this.classList.add('selected');
+                    selectedTime = this.textContent;
+                });
+            });
+        });
+    </script>
+    <style>
+        .progress-section {
+            padding: 40px 0;
+            background: #f8fafc;
+        }
+
+        .progress-indicator {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .progress-step {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .step-number {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background: #e5e7eb;
+            color: #6b7280;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+
+        .progress-step.active .step-number {
+            background: #2563eb;
+            color: white;
+        }
+
+        .progress-step span {
+            font-size: 0.9rem;
+            color: #6b7280;
+            font-weight: 500;
+        }
+
+        .progress-step.active span {
+            color: #2563eb;
+        }
+
+        .progress-line {
+            width: 80px;
+            height: 2px;
+            background: #e5e7eb;
+            margin: 0 1rem;
+        }
+
+        .appointment-form {
+            padding: 80px 0;
+        }
+
+        .form-step {
+            display: none;
+        }
+
+        .form-step.active {
+            display: block;
+        }
+
+        .form-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            border: 1px solid #e5e7eb;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .form-cards-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 2rem;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .form-header {
+            margin-bottom: 2rem;
+            text-align: center;
+        }
+
+        .form-header h2 {
+            margin-bottom: 0.5rem;
+        }
+
+        .form-header h3 {
+            margin-bottom: 0.5rem;
+        }
+
+        .datetime-selection {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+        }
+
+        .calendar-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 0.5rem;
+            margin-top: 1rem;
+        }
+
+        .calendar-day {
+            padding: 1rem;
+            text-align: center;
+            border: 2px solid #e5e7eb;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-weight: 600;
+        }
+
+        .calendar-day:hover,
+        .calendar-day.selected {
+            border-color: #2563eb;
+            background: #2563eb;
+            color: white;
+        }
+
+        .time-slots {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 0.5rem;
+            margin-top: 1rem;
+        }
+
+        .time-slot {
+            padding: 0.75rem;
+            text-align: center;
+            border: 2px solid #e5e7eb;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-size: 0.9rem;
+            font-weight: 500;
+        }
+
+        .time-slot:hover,
+        .time-slot.selected {
+            border-color: #2563eb;
+            background: #2563eb;
+            color: white;
+        }
+
+        .form-actions {
+            display: flex;
+            gap: 1rem;
+            margin-top: 2rem;
+        }
+
+        .form-actions .btn {
+            flex: 1;
+        }
+
+        .confirmation-card {
+            text-align: center;
+            max-width: 600px;
+        }
+
+        .confirmation-icon {
+            margin-bottom: 2rem;
+        }
+
+        .confirmation-icon i {
+            font-size: 4rem;
+            color: #10b981;
+        }
+
+        .appointment-summary {
+            background: #f8fafc;
+            padding: 2rem;
+            border-radius: 8px;
+            margin: 2rem 0;
+            text-align: left;
+        }
+
+        .appointment-summary h3 {
+            margin-bottom: 1rem;
+            text-align: center;
+        }
+
+        .summary-item {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 1rem;
+        }
+
+        .summary-item i {
+            color: #2563eb;
+            width: 20px;
+        }
+
+        .next-steps {
+            background: #fef3c7;
+            padding: 2rem;
+            border-radius: 8px;
+            margin: 2rem 0;
+            text-align: left;
+        }
+
+        .next-steps h3 {
+            text-align: center;
+            margin-bottom: 1rem;
+        }
+
+        .next-steps ul {
+            list-style-position: inside;
+        }
+
+        .next-steps li {
+            margin-bottom: 0.5rem;
+        }
+
+        .confirmation-actions {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            margin-top: 2rem;
+        }
+
+        @media (max-width: 768px) {
+            .progress-indicator {
+                flex-direction: column;
+                gap: 1rem;
+            }
+
+            .progress-line {
+                width: 2px;
+                height: 40px;
+                margin: 0;
+            }
+
+            .datetime-selection {
+                grid-template-columns: 1fr;
+            }
+
+            .calendar-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+
+            .time-slots {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .form-actions {
+                flex-direction: column;
+            }
+
+            .confirmation-actions {
+                flex-direction: column;
+            }
+        }
+    </style>
+</body>
+</html>

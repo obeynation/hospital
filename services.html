@@ -1,0 +1,332 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Medical Services - HealthCare Medical Center</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="nav-brand">
+                <i class="fas fa-heartbeat"></i>
+                <span>HealthCare Medical Center</span>
+            </div>
+            <nav class="nav-menu" id="navMenu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="services.html" class="nav-link active">Services</a>
+                <a href="doctors.html" class="nav-link">Doctors</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+                <a href="appointment.html" class="nav-link appointment-btn">Book Appointment</a>
+            </nav>
+            <div class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Our Medical Services</h1>
+                <p>Comprehensive healthcare services delivered by our team of experienced medical professionals using state-of-the-art technology and evidence-based practices.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Grid -->
+    <section class="services">
+        <div class="container">
+            <div class="services-grid">
+                <div class="service-card">
+                    <i class="fas fa-heart"></i>
+                    <h3>Cardiology</h3>
+                    <p>Complete heart care services including diagnosis, treatment, and prevention of cardiovascular diseases.</p>
+                    <div class="service-features">
+                        <h4>Key Services:</h4>
+                        <ul>
+                            <li>Cardiac Catheterization</li>
+                            <li>Echocardiography</li>
+                            <li>Stress Testing</li>
+                            <li>Heart Surgery</li>
+                        </ul>
+                    </div>
+                    <a href="appointment.html" class="btn btn-outline">Learn More</a>
+                </div>
+
+                <div class="service-card">
+                    <i class="fas fa-brain"></i>
+                    <h3>Neurology</h3>
+                    <p>Comprehensive care for brain, spine, and nervous system disorders with advanced diagnostic tools.</p>
+                    <div class="service-features">
+                        <h4>Key Services:</h4>
+                        <ul>
+                            <li>Brain Imaging</li>
+                            <li>Stroke Care</li>
+                            <li>Epilepsy Treatment</li>
+                            <li>Neurosurgery</li>
+                        </ul>
+                    </div>
+                    <a href="appointment.html" class="btn btn-outline">Learn More</a>
+                </div>
+
+                <div class="service-card">
+                    <i class="fas fa-bone"></i>
+                    <h3>Orthopedics</h3>
+                    <p>Expert care for musculoskeletal conditions including bones, joints, muscles, and ligaments.</p>
+                    <div class="service-features">
+                        <h4>Key Services:</h4>
+                        <ul>
+                            <li>Joint Replacement</li>
+                            <li>Sports Medicine</li>
+                            <li>Fracture Care</li>
+                            <li>Arthroscopy</li>
+                        </ul>
+                    </div>
+                    <a href="appointment.html" class="btn btn-outline">Learn More</a>
+                </div>
+
+                <div class="service-card">
+                    <i class="fas fa-eye"></i>
+                    <h3>Ophthalmology</h3>
+                    <p>Complete eye care services from routine eye exams to complex surgical procedures.</p>
+                    <div class="service-features">
+                        <h4>Key Services:</h4>
+                        <ul>
+                            <li>Cataract Surgery</li>
+                            <li>Retinal Care</li>
+                            <li>Glaucoma Treatment</li>
+                            <li>LASIK Surgery</li>
+                        </ul>
+                    </div>
+                    <a href="appointment.html" class="btn btn-outline">Learn More</a>
+                </div>
+
+                <div class="service-card">
+                    <i class="fas fa-baby"></i>
+                    <h3>Pediatrics</h3>
+                    <p>Specialized medical care for infants, children, and adolescents with child-friendly facilities.</p>
+                    <div class="service-features">
+                        <h4>Key Services:</h4>
+                        <ul>
+                            <li>Well-Child Visits</li>
+                            <li>Immunizations</li>
+                            <li>Growth Monitoring</li>
+                            <li>Child Development</li>
+                        </ul>
+                    </div>
+                    <a href="appointment.html" class="btn btn-outline">Learn More</a>
+                </div>
+
+                <div class="service-card">
+                    <i class="fas fa-cut"></i>
+                    <h3>General Surgery</h3>
+                    <p>Advanced surgical procedures using minimally invasive techniques and state-of-the-art equipment.</p>
+                    <div class="service-features">
+                        <h4>Key Services:</h4>
+                        <ul>
+                            <li>Laparoscopic Surgery</li>
+                            <li>Hernia Repair</li>
+                            <li>Gallbladder Surgery</li>
+                            <li>Appendectomy</li>
+                        </ul>
+                    </div>
+                    <a href="appointment.html" class="btn btn-outline">Learn More</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Emergency Services Highlight -->
+    <section class="emergency-services">
+        <div class="container">
+            <div class="emergency-content">
+                <div class="emergency-icon">
+                    <i class="fas fa-ambulance"></i>
+                </div>
+                <h2>24/7 Emergency Services</h2>
+                <p>Our emergency department is staffed 24 hours a day, 7 days a week with board-certified emergency physicians and experienced nurses ready to provide immediate care for all medical emergencies.</p>
+                <div class="emergency-stats">
+                    <div class="stat-item">
+                        <div class="stat-number">&lt; 10 min</div>
+                        <div class="stat-label">Average Wait Time</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">24/7</div>
+                        <div class="stat-label">Always Available</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">Level 1</div>
+                        <div class="stat-label">Trauma Center</div>
+                    </div>
+                </div>
+                <a href="tel:555-123-4567" class="btn btn-emergency">Emergency: (555) 123-4567</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Need Medical Care?</h2>
+                <p>Schedule an appointment with one of our specialists today.</p>
+                <div class="cta-buttons">
+                    <a href="appointment.html" class="btn btn-primary">Book Appointment</a>
+                    <a href="doctors.html" class="btn btn-outline">Find a Doctor</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-brand">
+                        <i class="fas fa-heartbeat"></i>
+                        <span>HealthCare Medical Center</span>
+                    </div>
+                    <p>Providing exceptional healthcare services with compassion and expertise since 1998.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="doctors.html">Doctors</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Services</h3>
+                    <ul>
+                        <li><a href="services.html">Cardiology</a></li>
+                        <li><a href="services.html">Neurology</a></li>
+                        <li><a href="services.html">Orthopedics</a></li>
+                        <li><a href="services.html">Emergency Care</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <div class="contact-info">
+                        <p><i class="fas fa-map-marker-alt"></i> 123 Healthcare Avenue, Medical City, MC 12345</p>
+                        <p><i class="fas fa-phone"></i> (555) 123-4567</p>
+                        <p><i class="fas fa-envelope"></i> info@healthcare.com</p>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 HealthCare Medical Center. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <style>
+        .service-features {
+            margin: 1.5rem 0;
+        }
+
+        .service-features h4 {
+            font-size: 1rem;
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+            color: #1f2937;
+        }
+
+        .service-features ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .service-features ul li {
+            padding: 0.25rem 0;
+            font-size: 0.9rem;
+            color: #6b7280;
+            position: relative;
+            padding-left: 1rem;
+        }
+
+        .service-features ul li::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 6px;
+            height: 6px;
+            background: #2563eb;
+            border-radius: 50%;
+        }
+
+        .emergency-services {
+            background: #fef2f2;
+            padding: 80px 0;
+        }
+
+        .emergency-content {
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .emergency-icon {
+            width: 80px;
+            height: 80px;
+            background: #dc2626;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 2rem;
+        }
+
+        .emergency-icon i {
+            font-size: 2.5rem;
+            color: white;
+        }
+
+        .emergency-services h2 {
+            color: #1f2937;
+            margin-bottom: 1rem;
+        }
+
+        .emergency-services p {
+            font-size: 1.125rem;
+            margin-bottom: 2rem;
+        }
+
+        .emergency-stats {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 2rem;
+            margin: 2rem 0;
+        }
+
+        @media (max-width: 768px) {
+            .emergency-stats {
+                grid-template-columns: 1fr;
+                gap: 1rem;
+            }
+        }
+    </style>
+</body>
+</html>
